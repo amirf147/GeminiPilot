@@ -26,9 +26,11 @@ Empower your automation workflows!  Directly open Gemini with pre-populated prom
 
 |   Shortcut (Mac/Windows)   |     Action     |
 |:--------------------------:|:--------------:|
-| ⌘/Ctrl + Shift + O         | Open new chat  |
+| ⌘/Ctrl + Shift + B         | Open new chat  |
 | ⌘/Ctrl + Shift + Backspace | Delete chat    |
-| ⌘/Ctrl + Shift + F         | Toggle sidebar |
+| ⌥/Alt + M                  | Toggle sidebar |
+| ⌥/Alt + ArrowLeft          | Close sidebar  |
+| ⌥/Alt + ArrowRight         | Open sidebar   |
 | ⌥/Alt + 0-9                | Go to nth chat |
 | ⌘/Ctrl + Shift + =         | Next chat      |
 | ⌘/Ctrl + Shift + –         | Previous chat  |
@@ -39,11 +41,15 @@ Empower your automation workflows!  Directly open Gemini with pre-populated prom
 | Shortcut (Mac/Windows) |             Action            |
 |:----------------------:|:-----------------------------:|
 |      Shift + Esc       |        Focus chat input       |
+|          /             | Focus input (when not in input)|
+|      Insert            | Focus input (when not in input)|
+|      Escape            | Blur input / clear prompt queue|
 |   ⌘/Ctrl + Shift + E   |           Edit text           |
 |   ⌘/Ctrl + Shift + ;   |      Copy last code block     |
 |   ⌘/Ctrl + Shift + '   |Copy second-to-last code block |
 |   ⌘/Ctrl + Shift + C   |         Copy response         |
-|   ⌘/Ctrl + Shift + K   |     Stop/start generation     |
+|   ⌘/Ctrl + Shift + K   |      Send prompt / submit     |
+|   ⌥/Alt + S            |      Send prompt / submit     |
 
 
 ## Draft Navigation
@@ -67,7 +73,25 @@ Empower your automation workflows!  Directly open Gemini with pre-populated prom
 
 | Shortcut (Mac/Windows) |         Action        |
 |:----------------------:|:---------------------:|
-|   ⌘/Ctrl + Shift + K   | Stop/start generation |
 |   ⌘/Ctrl + Shift + Y   |    Play/pause audio   |
 |   ⌘/Ctrl + Shift + S   |     Voice to text     |
-|       ⌘/Ctrl + O       |       Open file       |
+|   ⌘/Ctrl + O           |  Upload / Open file   |
+|   ⌘/Ctrl + B           |  Upload / Open file   |
+
+
+## Model switching & Power Tools
+
+| Shortcut (Mac/Windows) |         Action        |
+|:----------------------:|:---------------------:|
+|        ⌥/Alt + L       | Switch to 3.1 Flash-Lite |
+|   ⌘/Ctrl + Shift + F   | Switch to 3 Flash (Standard) |
+|        ⌥/Alt + F       | Switch to 3 Flash (Standard) |
+|        ⌥/Alt + T       | Switch to 3 Flash + Extended Thinking |
+|   ⌘/Ctrl + Shift + P   | Switch to 3.1 Pro     |
+|        ⌥/Alt + P       | Switch to 3.1 Pro     |
+|        ⌥/Alt + E       | Toggle Thinking Level |
+|        ⌥/Alt + I       | Open Temporary Chat   |
+|        ⌥/Alt + D       | Deep Research         |
+|        ⌥/Alt + U       | Upload Files          |
+|        ⌥/Alt + C       | Open Canvas           |
+|        ⌥/Alt + X       | Deselect Image        |
